@@ -17,7 +17,7 @@
 <meta name="theme-color" content="#0b1215">
 <link rel="canonical" href="https://kalash-dev.vercel.app/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1215'/%3E%3Cpath d='M22 17v30M22 33l17-16M26 31l16 16' stroke='%2343d1b5' stroke-width='6' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Kalash Dhangare","jobTitle":"Full Stack Developer","url":"https://kalash-dev.vercel.app/","email":"mailto:kalash.r.dhangare@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Nagpur","addressRegion":"Maharashtra","addressCountry":"IN"},"knowsAbout":["Python","Django","Flask","REST APIs","MySQL","MongoDB"],"sameAs":["https://www.linkedin.com/in/kalash-dhangare-647674264/","https://github.com/Kalash1805","https://codepen.io/Kalash-1805"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Kalash Dhangare","jobTitle":"Full Stack Developer","image":"https://kalash-dev.vercel.app/Kalash-Dhangare-Full-Stack-Developer.jpg","url":"https://kalash-dev.vercel.app/","email":"mailto:kalash.r.dhangare@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Nagpur","addressRegion":"Maharashtra","addressCountry":"IN"},"knowsAbout":["Python","Django","Flask","REST APIs","MySQL","MongoDB"],"sameAs":["https://www.linkedin.com/in/kalash-dhangare-647674264/","https://github.com/Kalash1805","https://codepen.io/Kalash-1805"]}</script>
 <meta name="color-scheme" content="light dark">
 
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -162,6 +162,10 @@ p { margin: 0; }
 .social { display: inline-flex; flex-wrap: wrap; gap: 0.625rem; align-items: center; }
 .snip { margin: 0.25rem 0 0.5rem; padding: 0.75rem 0.9rem; background: var(--code-bg); color: var(--code-fg); border: 1px solid var(--line); border-radius: 0.75rem; font-family: var(--mono); font-size: 0.75rem; line-height: 1.55; overflow-x: auto; white-space: pre; }
 .snip .d { color: var(--code-key); }
+.namerow { display: flex; align-items: center; gap: clamp(0.9rem, 2vw, 1.5rem); margin-top: 1.125rem; }
+.hero .namerow h1 { margin-top: 0; }
+.avatar { flex: none; width: clamp(4.5rem, 8vw, 7rem); aspect-ratio: 1; height: auto; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent); box-shadow: 0 0 0 0.3rem var(--accent-soft), 0 0.75rem 1.5rem -0.5rem rgba(0, 0, 0, .5); background: var(--surface); }
+@media (min-aspect-ratio: 5/4) { .hero .namerow { margin-top: 0.6rem; } }
 .pill { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.75rem 1.05rem 0.75rem 0.95rem; border: 1px solid var(--line); border-radius: 999px; color: var(--fg); text-decoration: none; font-family: var(--mono); font-size: 0.875rem; line-height: 1; transition: transform .2s, border-color .2s, background-color .2s; }
 .pill svg { width: 1.1rem; height: 1.1rem; flex: none; color: var(--accent); }
 .pill .arr { width: 0.8rem; height: 0.8rem; color: var(--muted); transition: transform .2s, color .2s; }
@@ -290,7 +294,10 @@ html{scroll-behavior:smooth}
   <header class="hero is-active" id="home" data-view="home">
     <div>
       <span class="avail"><i></i>Immediate joiner</span>
-      <h1>Kalash Dhangare</h1>
+      <div class="namerow">
+        <img class="avatar" src="Kalash-Dhangare-Full-Stack-Developer.jpg" srcset="Kalash-Dhangare-Full-Stack-Developer-360.jpg 360w, Kalash-Dhangare-Full-Stack-Developer.jpg 720w" sizes="(max-width: 760px) 72px, 112px" width="360" height="360" alt="Kalash Dhangare, Full Stack Developer from Nagpur, India" fetchpriority="high" decoding="async">
+        <h1>Kalash Dhangare</h1>
+      </div>
       <p class="role">Full Stack Developer · Python, Django, Flask</p>
       <ul class="reach" aria-label="Contact details">
         <li><span>linkedin</span><a href="https://www.linkedin.com/in/kalash-dhangare-647674264/" target="_blank" rel="noopener" aria-label="Kalash Dhangare on LinkedIn, opens in a new tab">Kalash Dhangare on LinkedIn ↗</a></li>
